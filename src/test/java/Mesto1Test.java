@@ -10,7 +10,7 @@ import static org.hamcrest.Matchers.equalTo;
 
 public class Mesto1Test {
 
-    String bearerToken = "сюда_впиши_свой_токен";
+    String bearerToken = "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJfaWQiOiI2OWFlYmU3NWIyMDcwNDAwM2RhOTU5ZTAiLCJpYXQiOjE3ODI5MTExMjYsImV4cCI6MTc4MzUxNTkyNn0.n0lCkdLoYL46KFlANuscHQGbe_hN8UL9rZogLjC4V40";
 
     @Before
     public void setUp() {
